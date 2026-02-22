@@ -1,0 +1,197 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:STU-{user}-{####}",
+ "creation": "2026-01-30 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "is_verified_student",
+  "column_break_user",
+  "university",
+  "university_email",
+  "academic_section",
+  "academic_level",
+  "field_of_study",
+  "graduation_year",
+  "column_break_academic",
+  "country",
+  "bio",
+  "social_section",
+  "linkedin_url",
+  "column_break_social",
+  "twitter_url",
+  "gamification_section",
+  "referral_code",
+  "referred_by",
+  "column_break_gamification",
+  "points",
+  "conferences_saved",
+  "conferences_attended"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_verified_student",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Verified Student"
+  },
+  {
+   "fieldname": "column_break_user",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "university",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "University"
+  },
+  {
+   "description": "Use .edu email for verification",
+   "fieldname": "university_email",
+   "fieldtype": "Data",
+   "label": "University Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "academic_section",
+   "fieldtype": "Section Break",
+   "label": "Academic Information"
+  },
+  {
+   "fieldname": "academic_level",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Academic Level",
+   "options": "\nHigh School\nUndergraduate\nMasters\nPhD\nPostdoc\nRecent Graduate"
+  },
+  {
+   "fieldname": "field_of_study",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Field of Study",
+   "options": "Field Of Study"
+  },
+  {
+   "fieldname": "graduation_year",
+   "fieldtype": "Int",
+   "label": "Graduation Year"
+  },
+  {
+   "fieldname": "column_break_academic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "bio",
+   "fieldtype": "Small Text",
+   "label": "Bio"
+  },
+  {
+   "fieldname": "social_section",
+   "fieldtype": "Section Break",
+   "label": "Social Links"
+  },
+  {
+   "fieldname": "linkedin_url",
+   "fieldtype": "Data",
+   "label": "LinkedIn URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "column_break_social",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "twitter_url",
+   "fieldtype": "Data",
+   "label": "Twitter/X URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "gamification_section",
+   "fieldtype": "Section Break",
+   "label": "Gamification"
+  },
+  {
+   "fieldname": "referral_code",
+   "fieldtype": "Data",
+   "label": "Referral Code",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "referred_by",
+   "fieldtype": "Link",
+   "label": "Referred By",
+   "options": "Student Profile"
+  },
+  {
+   "fieldname": "column_break_gamification",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "points",
+   "fieldtype": "Int",
+   "label": "Points",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "conferences_saved",
+   "fieldtype": "Int",
+   "label": "Conferences Saved",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "conferences_attended",
+   "fieldtype": "Int",
+   "label": "Conferences Attended",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-01-30 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Conference Project",
+ "name": "Student Profile",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

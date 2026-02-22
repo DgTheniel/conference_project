@@ -1,0 +1,338 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:slug",
+ "creation": "2026-01-30 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_info_section",
+  "title",
+  "slug",
+  "organizer",
+  "column_break_basic",
+  "conference_type",
+  "field_of_study",
+  "status",
+  "description_section",
+  "description",
+  "eligibility_summary",
+  "sponsorship_section",
+  "sponsorship_type",
+  "sponsorship_details",
+  "column_break_sponsorship",
+  "academic_level",
+  "location_section",
+  "location_type",
+  "country",
+  "city",
+  "column_break_location",
+  "venue",
+  "online_platform",
+  "dates_section",
+  "application_deadline",
+  "conference_start_date",
+  "column_break_dates",
+  "conference_end_date",
+  "timezone",
+  "links_section",
+  "application_url",
+  "official_website",
+  "column_break_links",
+  "source_url",
+  "source_name",
+  "meta_section",
+  "is_verified",
+  "is_featured",
+  "column_break_meta",
+  "view_count",
+  "save_count",
+  "share_count",
+  "external_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_info_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "slug",
+   "fieldtype": "Data",
+   "label": "Slug",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "organizer",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Organizer"
+  },
+  {
+   "fieldname": "column_break_basic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "conference_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Conference Type",
+   "options": "\nConference\nWorkshop\nFellowship\nGrant\nHackathon\nSummer School\nWebinar\nSymposium\nSeminar",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_of_study",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Field of Study",
+   "options": "Field Of Study",
+   "reqd": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nActive\nArchived\nCancelled"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "eligibility_summary",
+   "fieldtype": "Small Text",
+   "label": "Eligibility Summary"
+  },
+  {
+   "fieldname": "sponsorship_section",
+   "fieldtype": "Section Break",
+   "label": "Sponsorship Information"
+  },
+  {
+   "fieldname": "sponsorship_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sponsorship Type",
+   "options": "\nFully Sponsored\nPartially Sponsored\nRegistration Waiver\nNot Sponsored"
+  },
+  {
+   "fieldname": "sponsorship_details",
+   "fieldtype": "Text",
+   "label": "Sponsorship Details",
+   "description": "What expenses are covered (travel, accommodation, registration, stipend, etc.)"
+  },
+  {
+   "fieldname": "column_break_sponsorship",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "academic_level",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Academic Level",
+   "options": "\nUndergraduate\nMasters\nPhD\nPostdoc\nAny Level"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Location Type",
+   "options": "\nIn-Person\nOnline\nHybrid"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_location",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "venue",
+   "fieldtype": "Data",
+   "label": "Venue"
+  },
+  {
+   "depends_on": "eval:doc.location_type=='Online' || doc.location_type=='Hybrid'",
+   "fieldname": "online_platform",
+   "fieldtype": "Data",
+   "label": "Online Platform"
+  },
+  {
+   "fieldname": "dates_section",
+   "fieldtype": "Section Break",
+   "label": "Important Dates"
+  },
+  {
+   "fieldname": "application_deadline",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Application Deadline"
+  },
+  {
+   "fieldname": "conference_start_date",
+   "fieldtype": "Date",
+   "label": "Conference Start Date"
+  },
+  {
+   "fieldname": "column_break_dates",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "conference_end_date",
+   "fieldtype": "Date",
+   "label": "Conference End Date"
+  },
+  {
+   "default": "UTC",
+   "fieldname": "timezone",
+   "fieldtype": "Data",
+   "label": "Timezone"
+  },
+  {
+   "fieldname": "links_section",
+   "fieldtype": "Section Break",
+   "label": "Links & Source"
+  },
+  {
+   "fieldname": "application_url",
+   "fieldtype": "Data",
+   "label": "Application URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "official_website",
+   "fieldtype": "Data",
+   "label": "Official Website",
+   "options": "URL"
+  },
+  {
+   "fieldname": "column_break_links",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Where this opportunity was found",
+   "fieldname": "source_url",
+   "fieldtype": "Data",
+   "label": "Source URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "source_name",
+   "fieldtype": "Data",
+   "label": "Source Name"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "meta_section",
+   "fieldtype": "Section Break",
+   "label": "Metadata"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_verified",
+   "fieldtype": "Check",
+   "label": "Is Verified"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_featured",
+   "fieldtype": "Check",
+   "label": "Is Featured"
+  },
+  {
+   "fieldname": "column_break_meta",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "view_count",
+   "fieldtype": "Int",
+   "label": "View Count",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "save_count",
+   "fieldtype": "Int",
+   "label": "Save Count",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "share_count",
+   "fieldtype": "Int",
+   "label": "Share Count",
+   "read_only": 1
+  },
+  {
+   "description": "ID from source system for deduplication",
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-30 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Conference Project",
+ "name": "Conference",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Guest"
+  }
+ ],
+ "sort_field": "application_deadline",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include conference_project *.css
+recursive-include conference_project *.csv
+recursive-include conference_project *.html
+recursive-include conference_project *.ico
+recursive-include conference_project *.js
+recursive-include conference_project *.json
+recursive-include conference_project *.md
+recursive-include conference_project *.png
+recursive-include conference_project *.py
+recursive-include conference_project *.svg
+recursive-include conference_project *.txt
+recursive-exclude conference_project *.pyc
